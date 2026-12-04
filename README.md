@@ -6,44 +6,53 @@
 
 One square page tries to hold a whole Friday. This 1024×1024 poster
 squeezes the world news of 4 December 2026 into a single front page:
-40 dated stories spread across 11 regions, told with 13 drawn scenes
-and a numbered map so every story can be found at a glance.
+29 dated stories spread across all 6 continents, told with 13 drawn
+scenes and a numbered map so every story can be found at a glance.
+Every story on the page was first reported on the Friday itself.
 
 ## The three leads
 
 Italy leads the page because its Friday stops moving. A general
 strike halts trains from Thursday 21:00 to Friday 21:00, with 82 of
 120 Italo services running without any guarantee. The unions want a
-20% pay rise and a €12-an-hour minimum wage, and about 70,000 air
-passengers are caught in the knock-on disruption.
+20% pay rise, and about 70,000 air passengers are caught in the
+knock-on disruption.
 
-The second lead looks from Rome to Davos. Christine Lagarde is
-expected to be chosen this Friday as chair of the World Economic
-Forum, a move that takes her out of the European Central Bank on
-7 February 2027 and hands Europe's money job to a successor.
+The second lead goes to Manila, where Vice-President Sara Duterte
+takes the stand in her impeachment trial for the first time since
+it began in July. She is pressed on ₱817.87 million in alleged
+unexplained wealth; 14 of 24 senator-judges must vote to convict.
 
-Third comes Mumbai, where the Reserve Bank of India decides its
-policy rate with inflation back above 6%: the repo rate stands at
-5.50% while October inflation printed 6.09%.
+Third comes Sydney, sweltering at 40 degrees. The city hit 38°C by
+11am on the second day of an extreme heatwave, with a warning
+running to Sunday and total fire bans in force across New South
+Wales.
 
 ## Around the leads
 
 Below the leads, THE DAY IN TEN carries the ten stories a reader
-needs before coffee, and 27 shorter ALSO briefs fill the margins.
-Every brief names its source and wears a small chip — CONFIRMED,
-REPORTED, or SCHEDULED — so a rumour never dresses up as a fact.
-Pins 1 to 13 on the map match the 13 scenes, region by region.
+needs before coffee — India's rate call with inflation at 6.09%,
+the US jobs report, Seoul's seventh straight rise, China's
+services PMI at 51.4, chess Game 9, Spain's overseas vote count,
+a Falcon 9 launch, Gambia's silence day, Kazakhstan's rate
+decision, and New Zealand recounts that could flip a majority.
+Sixteen shorter ALSO briefs fill the margins. Every brief names
+its source and wears a small chip — CONFIRMED, REPORTED, OFFICIAL,
+or SCHEDULED — so a rumour never dresses up as a fact. Pins 1 to 13
+on the map match the 13 scenes, region by region.
 
-A NOT FRIDAY box keeps the date honest: the Kyiv mall attack and
-the Gaza briefing belong to Thursday 3 December, and the Papua
-unrest to 2 December, so none of them pose as Friday news.
+A DATE CHECK box keeps the date honest: Kyiv's mourning day belongs
+to the strikes of 2–3 December, the Hormuz mine claim and Kim's
+return home to 3 December, and the Papua clashes to 2 December, so
+none of them pose as Friday news.
 
 ## Numbers checked on the day
 
-Chess Game 8 ended drawn after 41 moves, leaving Sindarov ahead of
-Gukesh 5–3. Sydney observed 38°C on the way to a 40°C peak. And in
-Israel, Eisenkot's mandate deadline falls on Sunday 6 December,
-with a 48-seat path on the table.
+Seoul's KOSPI opened +1.83% at 5,619.51. China's services PMI rose
+to 51.4 with the composite at 52.3, though jobs fell for the first
+time in seven months. Sindarov leads Gukesh 5–3 going into Game 9,
+and Spain's overseas count covers 2,769,645 voters with PP and Vox
+holding 184 seats.
 
 ## Running it
 
