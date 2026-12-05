@@ -1,19 +1,33 @@
-// The World in One Day — Friday, 4 December 2026 (news-image-20261204 v10)
-// v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas
-import { copyFile, mkdir } from "node:fs/promises";
-import path from "node:path";
+// Poster delivery step for the 4 December 2026 front page.
+// The compiled artwork sits next to this module; the runner
+// expects a copy inside the output folder it hands us.
+
+import { copyFile, mkdir, stat } from "node:fs/promises";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const source = path.join(here, "entry.png");
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? path.join(here, "output");
-const dest = path.join(outDir, "entry.png");
+const moduleFolder = dirname(fileURLToPath(import.meta.url));
+const artworkOnDisk = join(moduleFolder, "entry.png");
+const destinationFolder = process.env.MAKEFUN_OUTPUT_DIR
+  ? resolve(process.env.MAKEFUN_OUTPUT_DIR)
+  : join(moduleFolder, "output");
+const deliveredArtwork = join(destinationFolder, "entry.png");
 
-try {
-  await mkdir(outDir, { recursive: true });
-  await copyFile(source, dest);
-  console.log(`Poster written to ${dest}`);
-} catch (err) {
-  console.error(`Failed to write poster: ${err instanceof Error ? err.message : String(err)}`);
-  process.exit(1);
+async function deliverPoster(): Promise<void> {
+  const artworkInfo = await stat(artworkOnDisk).catch(() => null);
+  if (artworkInfo === null || !artworkInfo.isFile()) {
+    throw new Error(
+      `poster artwork missing beside the entrypoint: ${artworkOnDisk}`,
+    );
+  }
+  await mkdir(destinationFolder, { recursive: true });
+  await copyFile(artworkOnDisk, deliveredArtwork);
+  console.log(`front page poster delivered to ${deliveredArtwork}`);
 }
+
+deliverPoster().catch((failure: unknown) => {
+  const reason =
+    failure instanceof Error ? failure.message : String(failure);
+  console.error(`poster delivery aborted — ${reason}`);
+  process.exitCode = 1;
+});
