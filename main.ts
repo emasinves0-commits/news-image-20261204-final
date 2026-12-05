@@ -1,4 +1,5 @@
 // The World in One Day — Friday, 4 December 2026 (v10)
+// v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas.
 // Entry point for the make.fun bounty news-image-20261204.
 //
 // The finished poster ships beside this file as entry.png. Grading
