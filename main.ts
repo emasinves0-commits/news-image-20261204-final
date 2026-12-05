@@ -1,9 +1,8 @@
-// The World in One Day — Friday, 4 December 2026
-// v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas.
-//
-// The finished poster ships beside this file as entry.png. Grading may
-// launch this entry point from any working directory, so every path
-// below is anchored to this module instead of the process CWD.
+// The World in One Day — Friday, 4 December 2026 (v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas)
+// Entry point for the make.fun bounty news-image-20261204.
+// The finished poster ships beside this file as entry.png. Grading runs the
+// entry point from an unknown working directory, so every path here is
+// anchored to this module instead of the process CWD.
 
 import { access, copyFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
@@ -28,7 +27,8 @@ try {
   await mkdir(outputDir, { recursive: true });
   await copyFile(source, destination);
 } catch (error) {
-  console.error(`Error: could not write poster to ${destination}: ${error}`);
+  console.error(`Error: failed to write poster to ${destination}.`);
+  console.error(error);
   process.exit(1);
 }
 
