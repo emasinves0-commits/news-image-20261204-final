@@ -1,9 +1,10 @@
-// The World in One Day — Friday, 4 December 2026
+// The World in One Day — Friday, 4 December 2026 (v10)
 // Entry point for the make.fun bounty news-image-20261204.
 //
 // The finished poster ships beside this file as entry.png. Grading
 // runs the entry point from an unknown working directory, so every
 // path here is anchored to this module instead of the process CWD.
+// Uses node:fs only — runs under both Node and Bun.
 
 import { access, copyFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
