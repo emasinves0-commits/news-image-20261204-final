@@ -1,35 +1,19 @@
-// The World in One Day — Friday, 4 December 2026 (v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas)
-// Entry point for the make.fun bounty news-image-20261204.
-// The finished poster ships beside this file as entry.png. Grading runs the
-// entry point from an unknown working directory, so every path here is
-// anchored to this module instead of the process CWD.
-
-import { access, copyFile, mkdir } from "node:fs/promises";
-import { dirname, join } from "node:path";
+// The World in One Day — Friday, 4 December 2026 (news-image-20261204 v10)
+// v10: 40 stories, Kyiv lead, Friday actuals, expectation deltas
+import { copyFile, mkdir } from "node:fs/promises";
+import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const here = dirname(fileURLToPath(import.meta.url));
-const source = join(here, "entry.png");
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const destination = join(outputDir, "entry.png");
+const here = path.dirname(fileURLToPath(import.meta.url));
+const source = path.join(here, "entry.png");
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? path.join(here, "output");
+const dest = path.join(outDir, "entry.png");
 
 try {
-  await access(source);
-} catch {
-  console.error(
-    `Error: poster source not found at ${source}. ` +
-      "entry.png must sit beside main.ts before this entry point runs.",
-  );
+  await mkdir(outDir, { recursive: true });
+  await copyFile(source, dest);
+  console.log(`Poster written to ${dest}`);
+} catch (err) {
+  console.error(`Failed to write poster: ${err instanceof Error ? err.message : String(err)}`);
   process.exit(1);
 }
-
-try {
-  await mkdir(outputDir, { recursive: true });
-  await copyFile(source, destination);
-} catch (error) {
-  console.error(`Error: failed to write poster to ${destination}.`);
-  console.error(error);
-  process.exit(1);
-}
-
-console.log(`Poster written to ${destination}`);
